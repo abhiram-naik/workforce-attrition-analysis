@@ -1,0 +1,58 @@
+// DAX measures used in powerbi/WorkforceAttrition.pbix.
+// Employees = data/processed/employees.csv joined (Power Query, left join on employee_id) to
+// data/processed/employee_scores.csv. Text measures feed the KPI cards (the new card visual
+// otherwise abbreviates large numbers).
+
+Employees[Headcount] =
+    COUNTROWS(Employees)
+
+Employees[Leavers] =
+    SUM(Employees[attrited])
+
+Employees[Attrition Rate] =
+    DIVIDE([Leavers], [Headcount])
+
+Employees[Company Attrition Rate] =
+    CALCULATE([Attrition Rate], REMOVEFILTERS(Employees))
+
+Employees[Leaver Share] =
+    DIVIDE([Leavers], CALCULATE([Leavers], ALLSELECTED(Employees)))
+
+Employees[Avg Monthly Income] =
+    AVERAGE(Employees[monthly_income])
+
+Employees[Active High Risk] =
+    CALCULATE(COUNTROWS(Employees), Employees[attrited] = 0, Employees[risk_decile] <= 2)
+
+Employees[Avg Predicted Risk] =
+    AVERAGE(Employees[attrition_probability])
+
+Employees[Overtime Share] =
+    DIVIDE(CALCULATE(COUNTROWS(Employees), Employees[overtime] = "Yes"), [Headcount])
+
+Employees[Headcount Text] =
+    FORMAT([Headcount], "#,0")
+
+Employees[Leavers Text] =
+    FORMAT([Leavers], "#,0")
+
+Employees[Attrition Rate Text] =
+    FORMAT([Attrition Rate], "0.0%")
+
+Employees[Overtime Gap Text] =
+    FORMAT(CALCULATE([Attrition Rate], Employees[overtime] = "Yes"), "0.0%") & " vs " & FORMAT(CALCULATE([Attrition Rate], Employees[overtime] = "No"), "0.0%")
+
+Employees[Income Gap Text] =
+    FORMAT(CALCULATE([Avg Monthly Income], Employees[attrited] = 1), "#,0") & " vs " & FORMAT(CALCULATE([Avg Monthly Income], Employees[attrited] = 0), "#,0")
+
+Employees[Active High Risk Text] =
+    FORMAT([Active High Risk], "#,0")
+
+Metrics[AUC Text] =
+    FORMAT(CALCULATE(MAX(Metrics[value]), Metrics[metric] = "test_roc_auc"), "0.000")
+
+Metrics[Top20 Capture Text] =
+    FORMAT(CALCULATE(MAX(Lift[cumulative_leaver_capture_pct]), Lift[risk_decile] = 2) / 100, "0%")
+
+Metrics[Cost 50 Text] =
+    FORMAT(CALCULATE(SUM(Cost[estimated_replacement_cost]), Cost[replacement_cost_share] = 0.5) / 1000000, "0.00") & "M"

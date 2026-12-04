@@ -1,0 +1,11 @@
+department,job_role,active_high_risk_employees,avg_predicted_risk_pct,overtime_share_pct,annual_payroll
+Research & Development,Laboratory Technician,39,43.2,35.9,1673028.0
+Research & Development,Research Scientist,35,41.2,85.7,1533852.0
+Sales,Sales Executive,28,40.4,60.7,2044860.0
+Sales,Sales Representative,18,47.9,38.9,636984.0
+Human Resources,Human Resources,11,37.3,45.5,582660.0
+Research & Development,Manufacturing Director,4,40.7,100.0,467172.0
+Research & Development,Research Director,4,40.0,100.0,744648.0
+Research & Development,Healthcare Representative,2,56.9,50.0,146700.0
+Research & Development,Manager,1,47.2,100.0,205476.0
+Sales,Manager,1,32.2,100.0,202464.0

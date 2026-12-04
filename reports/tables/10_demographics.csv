@@ -1,0 +1,21 @@
+attribute,value,employees,leavers,attrition_rate_pct
+education,1 Below College,170,31,18.24
+education,2 College,282,44,15.6
+education,3 Bachelor,572,99,17.31
+education,4 Master,398,58,14.57
+education,5 Doctor,48,5,10.42
+education_field,Human Resources,27,7,25.93
+education_field,Life Sciences,606,89,14.69
+education_field,Marketing,159,35,22.01
+education_field,Medical,464,63,13.58
+education_field,Other,82,11,13.41
+education_field,Technical Degree,132,32,24.24
+gender,Female,588,87,14.8
+gender,Male,882,150,17.01
+marital_status,Divorced,327,33,10.09
+marital_status,Married,673,84,12.48
+marital_status,Single,470,120,25.53
+performance,3 Excellent,1244,200,16.08
+performance,4 Outstanding,226,37,16.37
+stock_options,No,631,154,24.41
+stock_options,Yes,839,83,9.89

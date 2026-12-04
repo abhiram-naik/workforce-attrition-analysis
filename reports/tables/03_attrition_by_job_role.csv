@@ -1,0 +1,10 @@
+job_role,employees,leavers,attrition_rate_pct,headcount_share_pct,leaver_share_pct,avg_monthly_income
+Sales Representative,83,33,39.76,5.65,13.92,2626.0
+Laboratory Technician,259,62,23.94,17.62,26.16,3237.17
+Human Resources,52,12,23.08,3.54,5.06,4235.75
+Sales Executive,326,57,17.48,22.18,24.05,6924.28
+Research Scientist,292,47,16.1,19.86,19.83,3239.97
+Manufacturing Director,145,10,6.9,9.86,4.22,7295.14
+Healthcare Representative,131,9,6.87,8.91,3.8,7528.76
+Manager,102,5,4.9,6.94,2.11,17181.68
+Research Director,80,2,2.5,5.44,0.84,16033.55

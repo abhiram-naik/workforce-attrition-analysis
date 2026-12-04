@@ -1,0 +1,10 @@
+department,replacement_cost_share,leavers,leaver_annual_payroll,estimated_replacement_cost
+Research & Development,0.25,133,6556488.0,1639122.0
+Sales,0.25,92,6522936.0,1630734.0
+Human Resources,0.25,12,535068.0,133767.0
+Research & Development,0.5,133,6556488.0,3278244.0
+Sales,0.5,92,6522936.0,3261468.0
+Human Resources,0.5,12,535068.0,267534.0
+Research & Development,1.0,133,6556488.0,6556488.0
+Sales,1.0,92,6522936.0,6522936.0
+Human Resources,1.0,12,535068.0,535068.0

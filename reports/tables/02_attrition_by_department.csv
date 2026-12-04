@@ -1,0 +1,4 @@
+department,employees,leavers,attrition_rate_pct,headcount_share_pct,leaver_share_pct,avg_monthly_income
+Sales,446,92,20.63,30.34,38.82,6959.17
+Human Resources,63,12,19.05,4.29,5.06,6654.51
+Research & Development,961,133,13.84,65.37,56.12,6281.25

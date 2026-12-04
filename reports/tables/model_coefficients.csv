@@ -1,0 +1,25 @@
+feature,label,coefficient,odds_ratio
+overtime,Overtime: Yes (vs No),1.697,5.46
+business_travel=Travel Frequently,Business travel: Travel Frequently (vs Non-Travel),1.426,4.163
+job_role=Sales Representative,Job role: Sales Representative (vs Research Scientist),1.39,4.014
+job_role=Laboratory Technician,Job role: Laboratory Technician (vs Research Scientist),0.817,2.264
+job_role=Human Resources,Job role: Human Resources (vs Research Scientist),0.655,1.926
+business_travel=Travel Rarely,Business travel: Travel Rarely (vs Non-Travel),0.588,1.8
+job_role=Sales Executive,Job role: Sales Executive (vs Research Scientist),0.58,1.786
+distance_from_home,Distance from home (per extra 5 units),0.187,1.206
+years_since_last_promotion,Years since last promotion (per extra year),0.143,1.154
+job_role=Manager,Job role: Manager (vs Research Scientist),0.112,1.118
+num_companies_worked,Previous employers (per extra company),0.112,1.118
+years_at_company,Years at company (per extra year),-0.001,0.999
+monthly_income,Monthly income (per extra 1K),-0.094,0.91
+years_with_curr_manager,Years with current manager (per extra year),-0.157,0.855
+training_times_last_year,Trainings last year (per extra training),-0.196,0.822
+relationship_satisfaction,"Relationship satisfaction (per point, 1-4)",-0.229,0.796
+work_life_balance,"Work-life balance (per point, 1-4)",-0.306,0.736
+environment_satisfaction,"Environment satisfaction (per point, 1-4)",-0.354,0.702
+job_satisfaction,"Job satisfaction (per point, 1-4)",-0.367,0.693
+job_role=Manufacturing Director,Job role: Manufacturing Director (vs Research Scientist),-0.412,0.662
+job_involvement,"Job involvement (per point, 1-4)",-0.523,0.593
+job_role=Healthcare Representative,Job role: Healthcare Representative (vs Research Scientist),-0.603,0.547
+job_role=Research Director,Job role: Research Director (vs Research Scientist),-0.9,0.407
+has_stock_options,Stock options: Yes (vs none),-1.229,0.293

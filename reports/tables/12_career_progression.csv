@@ -1,0 +1,9 @@
+measure,band,employees,leavers,attrition_rate_pct
+years_since_last_promotion,1. Promoted this year,581,110,18.93
+years_since_last_promotion,2. 1-2 years,516,76,14.73
+years_since_last_promotion,3. 3-5 years,158,16,10.13
+years_since_last_promotion,4. 6+ years,215,35,16.28
+years_with_curr_manager,1. New manager (0 years),263,85,32.32
+years_with_curr_manager,2. 1-2 years,420,61,14.52
+years_with_curr_manager,3. 3-6 years,300,38,12.67
+years_with_curr_manager,4. 7+ years,487,53,10.88

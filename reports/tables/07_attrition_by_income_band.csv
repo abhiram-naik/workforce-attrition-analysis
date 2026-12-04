@@ -1,0 +1,6 @@
+income_band,employees,leavers,attrition_rate_pct,headcount_share_pct,leaver_share_pct,avg_monthly_income
+1. Under 2.5K,224,77,34.38,15.24,32.49,2128.58
+2. 2.5K-5K,525,86,16.38,35.71,36.29,3642.23
+3. 5K-7.5K,310,30,9.68,21.09,12.66,6001.14
+4. 7.5K-10K,130,19,14.62,8.84,8.02,8798.42
+5. 10K+,281,25,8.9,19.12,10.55,14826.28

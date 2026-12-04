@@ -1,0 +1,4 @@
+business_travel,employees,leavers,attrition_rate_pct,headcount_share_pct,leaver_share_pct,avg_monthly_income
+Travel Frequently,277,69,24.91,18.84,29.11,6193.73
+Travel Rarely,1043,156,14.96,70.95,65.82,6619.71
+Non-Travel,150,12,8.0,10.2,5.06,6261.95

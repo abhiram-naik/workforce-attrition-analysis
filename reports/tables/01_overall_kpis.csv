@@ -1,0 +1,2 @@
+employees,leavers,attrition_rate_pct,avg_monthly_income,avg_monthly_income_leavers,avg_monthly_income_stayers,median_tenure_leavers,median_tenure_stayers,median_age_leavers,median_age_stayers,overtime_share_pct,annual_payroll_of_leavers
+1470,237,16.12,6502.93,4787.09,6832.74,3.0,6.0,32.0,36.0,28.3,13614492.0

@@ -1,0 +1,6 @@
+tenure_band,employees,leavers,attrition_rate_pct,headcount_share_pct,leaver_share_pct,cumulative_leaver_share_pct
+1. 0-1 years,215,75,34.88,14.63,31.65,31.65
+2. 2 years,127,27,21.26,8.64,11.39,43.04
+3. 3-5 years,434,60,13.82,29.52,25.32,68.35
+4. 6-10 years,448,55,12.28,30.48,23.21,91.56
+5. 11+ years,246,20,8.13,16.73,8.44,100.0

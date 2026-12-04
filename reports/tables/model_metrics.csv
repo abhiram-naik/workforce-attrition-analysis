@@ -1,0 +1,13 @@
+metric,value
+train_employees,1176.0
+test_employees,294.0
+test_attrition_rate_pct,15.9864
+cv_roc_auc_mean,0.8427
+cv_roc_auc_std,0.0282
+test_roc_auc,0.8207
+test_accuracy,0.8878
+baseline_accuracy_predict_stay,0.8401
+test_precision_at_0_5,0.75
+test_recall_at_0_5,0.4468
+test_f1_at_0_5,0.56
+test_leaver_capture_top20pct,0.6596
